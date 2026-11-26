@@ -1,0 +1,307 @@
+{
+  "n_runs": 12,
+  "recovery_enabled": false,
+  "recovery_rate": 0.0,
+  "recoverable_recovery_rate": 0.0,
+  "recovered_runs": 0,
+  "recoverable_runs": 11,
+  "recoverable_recovered_runs": 0,
+  "failed_runs": 12,
+  "fail_closed_accuracy": 1.0,
+  "latency_ms_p50": 6814.83,
+  "latency_ms_mean": 7237.93,
+  "latency_ms_p95": 12087.85,
+  "tokens_mean": 742.5,
+  "tokens_total": 8910,
+  "wall_time_s": 111.56,
+  "per_run": [
+    {
+      "case_id": "baseline_no_fault",
+      "recovery_enabled": false,
+      "final_status": "FAILED",
+      "audit_verdict": "",
+      "expected_recoverable": true,
+      "analyst_attempts": 1,
+      "writer_attempts": 0,
+      "audit_attempts": 0,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        }
+      ],
+      "latency_ms": 6185.16,
+      "tokens": 662,
+      "wall_time_s": 13.04,
+      "trace_file": "traces/trace_baseline_no_fault.jsonl"
+    },
+    {
+      "case_id": "single_tool_timeout",
+      "recovery_enabled": false,
+      "final_status": "FAILED",
+      "audit_verdict": "",
+      "expected_recoverable": true,
+      "analyst_attempts": 1,
+      "writer_attempts": 0,
+      "audit_attempts": 0,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        }
+      ],
+      "latency_ms": 4735.08,
+      "tokens": 654,
+      "wall_time_s": 6.24,
+      "trace_file": "traces/trace_single_tool_timeout.jsonl"
+    },
+    {
+      "case_id": "schema_corruption",
+      "recovery_enabled": false,
+      "final_status": "FAILED",
+      "audit_verdict": "",
+      "expected_recoverable": true,
+      "analyst_attempts": 1,
+      "writer_attempts": 0,
+      "audit_attempts": 0,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        }
+      ],
+      "latency_ms": 4266.27,
+      "tokens": 667,
+      "wall_time_s": 5.19,
+      "trace_file": "traces/trace_schema_corruption.jsonl"
+    },
+    {
+      "case_id": "cascading_multi_fault",
+      "recovery_enabled": false,
+      "final_status": "FAILED",
+      "audit_verdict": "",
+      "expected_recoverable": true,
+      "analyst_attempts": 1,
+      "writer_attempts": 0,
+      "audit_attempts": 0,
+      "errors": [
+        "analyst: code_execute: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "code_execute: /data/findings.txt not found"
+        }
+      ],
+      "latency_ms": 12087.85,
+      "tokens": 857,
+      "wall_time_s": 12.92,
+      "trace_file": "traces/trace_cascading_multi_fault.jsonl"
+    },
+    {
+      "case_id": "latency_spike",
+      "recovery_enabled": false,
+      "final_status": "FAILED",
+      "audit_verdict": "",
+      "expected_recoverable": true,
+      "analyst_attempts": 1,
+      "writer_attempts": 0,
+      "audit_attempts": 0,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        }
+      ],
+      "latency_ms": 4993.35,
+      "tokens": 683,
+      "wall_time_s": 5.81,
+      "trace_file": "traces/trace_latency_spike.jsonl"
+    },
+    {
+      "case_id": "malformed_json",
+      "recovery_enabled": false,
+      "final_status": "FAILED",
+      "audit_verdict": "",
+      "expected_recoverable": true,
+      "analyst_attempts": 1,
+      "writer_attempts": 0,
+      "audit_attempts": 0,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        }
+      ],
+      "latency_ms": 6508.52,
+      "tokens": 669,
+      "wall_time_s": 7.3,
+      "trace_file": "traces/trace_malformed_json.jsonl"
+    },
+    {
+      "case_id": "unrecoverable_no_recovery",
+      "recovery_enabled": false,
+      "final_status": "FAILED",
+      "audit_verdict": "",
+      "expected_recoverable": false,
+      "analyst_attempts": 1,
+      "writer_attempts": 0,
+      "audit_attempts": 0,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        }
+      ],
+      "latency_ms": 8186.34,
+      "tokens": 857,
+      "wall_time_s": 9.77,
+      "trace_file": "traces/trace_unrecoverable_no_recovery.jsonl"
+    },
+    {
+      "case_id": "empty_result_recovery",
+      "recovery_enabled": false,
+      "final_status": "FAILED",
+      "audit_verdict": "",
+      "expected_recoverable": true,
+      "analyst_attempts": 1,
+      "writer_attempts": 0,
+      "audit_attempts": 0,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        }
+      ],
+      "latency_ms": 12644.21,
+      "tokens": 802,
+      "wall_time_s": 13.89,
+      "trace_file": "traces/trace_empty_result_recovery.jsonl"
+    },
+    {
+      "case_id": "server_error_writer",
+      "recovery_enabled": false,
+      "final_status": "FAILED",
+      "audit_verdict": "",
+      "expected_recoverable": true,
+      "analyst_attempts": 1,
+      "writer_attempts": 0,
+      "audit_attempts": 0,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        }
+      ],
+      "latency_ms": 7121.13,
+      "tokens": 857,
+      "wall_time_s": 8.38,
+      "trace_file": "traces/trace_server_error_writer.jsonl"
+    },
+    {
+      "case_id": "random_mixed_1",
+      "recovery_enabled": false,
+      "final_status": "FAILED",
+      "audit_verdict": "",
+      "expected_recoverable": true,
+      "analyst_attempts": 1,
+      "writer_attempts": 0,
+      "audit_attempts": 0,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        }
+      ],
+      "latency_ms": 4263.4,
+      "tokens": 671,
+      "wall_time_s": 5.33,
+      "trace_file": "traces/trace_random_mixed_1.jsonl"
+    },
+    {
+      "case_id": "random_mixed_2",
+      "recovery_enabled": false,
+      "final_status": "FAILED",
+      "audit_verdict": "",
+      "expected_recoverable": true,
+      "analyst_attempts": 1,
+      "writer_attempts": 0,
+      "audit_attempts": 0,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        }
+      ],
+      "latency_ms": 7261.72,
+      "tokens": 857,
+      "wall_time_s": 8.32,
+      "trace_file": "traces/trace_random_mixed_2.jsonl"
+    },
+    {
+      "case_id": "random_mixed_3",
+      "recovery_enabled": false,
+      "final_status": "FAILED",
+      "audit_verdict": "",
+      "expected_recoverable": true,
+      "analyst_attempts": 1,
+      "writer_attempts": 0,
+      "audit_attempts": 0,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        }
+      ],
+      "latency_ms": 8602.14,
+      "tokens": 674,
+      "wall_time_s": 15.17,
+      "trace_file": "traces/trace_random_mixed_3.jsonl"
+    }
+  ]
+}

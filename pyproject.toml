@@ -30,4 +30,5 @@ where = ["src"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["src"]
-addopts = "-q"
+addopts = "-q -m 'not live'"
+markers = ["live: tests that call live LLM/API endpoints"]

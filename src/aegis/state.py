@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from typing import Any, Dict, List, Optional, TypedDict
+from typing import Any, Dict, List, Optional, Tuple, TypedDict
 
 
 class TraceRecord(TypedDict, total=False):
@@ -27,6 +27,8 @@ class AegisState(TypedDict, total=False):
     fault_rate: float
     fault_seed: int
     max_attempts: int
+    recovery_enabled: bool
+    forced_faults: List[Tuple[str, str]]
     # data
     findings: List[str]
     metrics: Dict[str, Any]
@@ -53,13 +55,16 @@ class AegisState(TypedDict, total=False):
     report_path: str
 
 
-def initial_state(run_id: str, topic: str, fault_rate: float = 0.15, fault_seed: int = 0, max_attempts: int = 3) -> AegisState:
+def initial_state(run_id: str, topic: str, fault_rate: float = 0.15, fault_seed: int = 0, max_attempts: int = 3,
+                  recovery_enabled: bool = True, forced_faults=None) -> AegisState:
     return {
         "run_id": run_id,
         "topic": topic,
         "fault_rate": fault_rate,
         "fault_seed": fault_seed,
         "max_attempts": max_attempts,
+        "recovery_enabled": recovery_enabled,
+        "forced_faults": forced_faults or [],
         "findings": [],
         "metrics": {},
         "draft_report": "",

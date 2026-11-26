@@ -1,0 +1,12 @@
+{"id":"baseline_no_fault","topic":"artificial intelligence agent","fault_rate":0.0,"fault_seed":1,"expected_recoverable":true,"forced_faults":[]}
+{"id":"single_tool_timeout","topic":"artificial intelligence agent","fault_rate":0.0,"fault_seed":2,"expected_recoverable":true,"forced_faults":[["web_search","timeout"]]}
+{"id":"schema_corruption","topic":"artificial intelligence agent","fault_rate":0.0,"fault_seed":3,"expected_recoverable":true,"forced_faults":[["code_execute","schema_error"]]}
+{"id":"cascading_multi_fault","topic":"artificial intelligence agent","fault_rate":0.0,"fault_seed":4,"expected_recoverable":true,"forced_faults":[["web_search","server_error"],["code_execute","missing_file"]]}
+{"id":"latency_spike","topic":"artificial intelligence agent","fault_rate":0.0,"fault_seed":5,"expected_recoverable":true,"forced_faults":[["code_execute","latency_spike"]]}
+{"id":"malformed_json","topic":"artificial intelligence agent","fault_rate":0.0,"fault_seed":6,"expected_recoverable":true,"forced_faults":[["audit_check","malformed_json"]]}
+{"id":"unrecoverable_no_recovery","topic":"artificial intelligence agent","fault_rate":0.0,"fault_seed":7,"expected_recoverable":false,"recovery_enabled":false,"max_attempts":1,"forced_faults":[["analyst","missing_file"]]}
+{"id":"empty_result_recovery","topic":"artificial intelligence agent","fault_rate":0.0,"fault_seed":8,"expected_recoverable":true,"forced_faults":[["code_execute","empty_result"]]}
+{"id":"server_error_writer","topic":"artificial intelligence agent","fault_rate":0.0,"fault_seed":9,"expected_recoverable":true,"forced_faults":[["filesystem_write","server_error"]]}
+{"id":"random_mixed_1","topic":"artificial intelligence agent","fault_rate":0.25,"fault_seed":10,"expected_recoverable":true,"forced_faults":[]}
+{"id":"random_mixed_2","topic":"artificial intelligence agent","fault_rate":0.25,"fault_seed":11,"expected_recoverable":true,"forced_faults":[]}
+{"id":"random_mixed_3","topic":"artificial intelligence agent","fault_rate":0.25,"fault_seed":12,"expected_recoverable":true,"forced_faults":[]}
