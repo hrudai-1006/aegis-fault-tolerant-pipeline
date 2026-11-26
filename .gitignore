@@ -1,0 +1,10 @@
+.env
+*.env
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+traces/*.jsonl
+ledger.json
+report.md
+.venv/

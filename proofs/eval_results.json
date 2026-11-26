@@ -1,0 +1,4015 @@
+{
+  "n_runs": 100,
+  "fault_rate": 0.15,
+  "recovery_rate": 1.0,
+  "recovered_runs": 100,
+  "failed_runs": 0,
+  "latency_ms_p50": 0.35,
+  "latency_ms_mean": 0.38,
+  "latency_ms_p95": 0.49,
+  "tokens_mean": 1864,
+  "tokens_total": 186400,
+  "wall_time_s": 0.61,
+  "per_run": [
+    {
+      "run_id": "eval_0",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: code_execute: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "code_execute: /data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.53,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_1",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.43,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_2",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.35,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_3",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.34,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_4",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.35,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_5",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.34,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_6",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.29,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_7",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.34,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_8",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.33,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_9",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.35,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_10",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.38,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_11",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.39,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_12",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.44,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_13",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.49,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_14",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.48,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_15",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 1.22,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_16",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.33,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_17",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.35,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_18",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.38,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_19",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.34,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_20",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.36,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_21",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.37,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_22",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.39,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_23",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.38,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_24",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.38,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_25",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.33,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_26",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.38,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_27",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: code_execute: simulated 500 server error"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "code_execute: simulated 500 server error"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.31,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_28",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.34,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_29",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.33,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_30",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.34,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_31",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.29,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_32",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.35,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_33",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.34,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_34",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.34,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_35",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.34,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_36",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.33,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_37",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.37,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_38",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.35,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_39",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.33,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_40",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.3,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_41",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.36,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_42",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.33,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_43",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.3,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_44",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: code_execute: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "code_execute: /data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.29,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_45",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.33,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_46",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.32,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_47",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.35,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_48",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.33,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_49",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.37,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_50",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.35,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_51",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.54,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_52",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: code_execute: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "code_execute: /data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.32,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_53",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.32,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_54",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.35,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_55",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.44,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_56",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.35,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_57",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.34,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_58",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.32,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_59",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.32,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_60",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.31,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_61",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.32,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_62",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.33,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_63",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.34,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_64",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.36,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_65",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.35,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_66",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.3,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_67",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.33,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_68",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.31,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_69",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.31,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_70",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.37,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_71",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.32,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_72",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.33,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_73",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.37,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_74",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.34,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_75",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.31,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_76",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.38,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_77",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.31,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_78",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.33,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_79",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.33,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_80",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.39,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_81",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.32,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_82",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.42,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_83",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.47,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_84",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.44,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_85",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.49,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_86",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.36,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_87",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.42,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_88",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.54,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_89",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.38,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_90",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.69,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_91",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.44,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_92",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.49,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_93",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.41,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_94",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.37,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_95",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.41,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_96",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.37,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_97",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.38,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_98",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: code_execute: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "code_execute: /data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.38,
+      "tokens": 1864
+    },
+    {
+      "run_id": "eval_99",
+      "final_status": "DONE",
+      "audit_verdict": "APPROVED",
+      "analyst_attempts": 2,
+      "writer_attempts": 2,
+      "audit_attempts": 2,
+      "errors": [
+        "analyst: /data/findings.txt not found"
+      ],
+      "recovery_events": [
+        {
+          "agent": "analyst-agent",
+          "event": "tool_failure",
+          "detail": "/data/findings.txt not found"
+        },
+        {
+          "agent": "analyst-agent",
+          "event": "recovered",
+          "detail": "inline recompute"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "rejected",
+          "detail": "Unsupported claims: 150% YoY adoption rate claim is not in findings"
+        },
+        {
+          "agent": "writer-agent",
+          "event": "revised",
+          "detail": "removed ungrounded claim"
+        },
+        {
+          "agent": "auditor-agent",
+          "event": "recovered",
+          "detail": "re-audit passed"
+        }
+      ],
+      "latency_ms": 0.35,
+      "tokens": 1864
+    }
+  ]
+}
